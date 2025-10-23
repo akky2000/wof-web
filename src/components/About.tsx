@@ -10,6 +10,9 @@ const About = () => {
   return (
     <section id="about" className="py-20 bg-background" ref={ref}>
       <div className="container mx-auto px-4">
+        <h1 className="text-3xl md:text-5xl font-bold text-foreground mt-4">
+            About us
+          </h1>
         <div className="grid lg:grid-cols-2 gap-12 items-center">
          
           
@@ -20,9 +23,9 @@ const About = () => {
             transition={{ duration: 0.8 }}
             className="relative rounded-3xl overflow-hidden shadow-2xl"
           >
-             <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
+             {/* <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             About us
-          </h1>
+          </h1> */}
             
             <img
               src={aboutImage}

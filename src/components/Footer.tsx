@@ -246,12 +246,12 @@ const Footer = () => {
               </li>
               <li>
                 <a href="tel:+012-345-6789" className="hover:text-accent transition-colors">
-                  +012-345-6789
+                  +91 95231 81953
                 </a>
               </li>
               <li className="text-sm">
                 9889 Lorem Ipsum Street,
-                <br /> Pellentesque, CA, USA
+                <br /> Dehradhu , U.K.,India
               </li>
             </ul>
           </div>

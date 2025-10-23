@@ -208,7 +208,6 @@
 // };
 
 // export default Hero;
-
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import { Sparkles } from "lucide-react";
@@ -216,7 +215,7 @@ import heroPets from "@/assets/imagee.png";
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen bg-[#FF6B3D] overflow-hidden rounded-b-[100px] flex items-center">
+    <section className="relative min-h-screen bg-[#FF6B3D] overflow-hidden rounded-b-[100px] flex items-center mt-10 ">
       {/* Decorative Sparkles */}
       <motion.div
         initial={{ opacity: 0, scale: 0 }}
